@@ -184,6 +184,13 @@ The scheduled task is configured in `bootstrap/app.php` using the `withSchedule(
 <img width="1920" height="1200" alt="2025-12-29_16-37-26" src="https://github.com/user-attachments/assets/afbcd7d6-6f2a-4f45-9262-df337d356b60" />
 <img width="1920" height="1200" alt="2025-12-29_16-40-12" src="https://github.com/user-attachments/assets/f9e7b257-a914-42e8-ac4a-4ce59af2ff3f" />
 
+## ⭐ If You Found This Useful
+
+If this project helped you - whether it saved you time, taught you something, or gave you an idea - please consider leaving a star or a like.
+A ⭐, 👍, ❤️, or 💎 tells me that the work matters. It's a small gesture that genuinely fuels my motivation to keep improving the project and building new tools.
+
+Thanks for your interest in this project!
+
 ## License
 
 The 'Converter pdf to jpeg' is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
