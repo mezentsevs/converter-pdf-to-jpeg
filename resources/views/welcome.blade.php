@@ -15,7 +15,7 @@
     @endif
 </head>
 <body class="font-sans antialiased dark:bg-gray-900 dark:text-white/50">
-    <div class="min-h-screen bg-gradient-to-b from-gray-50 to-white dark:from-gray-900 dark:to-gray-800">
+    <div class="min-h-screen bg-linear-to-b from-gray-50 to-white dark:from-gray-900 dark:to-gray-800">
         <nav class="container mx-auto px-4 py-6">
             <div class="flex items-center justify-between">
                 <div class="flex items-center space-x-3">
@@ -41,7 +41,7 @@
                             </a>
                             @if (Route::has('register'))
                                 <a href="{{ route('register') }}" 
-                                   class="px-3 sm:px-4 py-2 text-sm font-medium text-white bg-indigo-600 dark:bg-indigo-500 rounded-lg hover:bg-indigo-700 dark:hover:bg-indigo-600 transition-all duration-200 shadow-sm hover:shadow whitespace-nowrap">
+                                   class="px-3 sm:px-4 py-2 text-sm font-medium text-white bg-indigo-600 dark:bg-indigo-500 rounded-lg hover:bg-indigo-700 dark:hover:bg-indigo-600 transition-all duration-200 shadow-xs hover:shadow-sm whitespace-nowrap">
                                     Register
                                 </a>
                             @endif
@@ -107,7 +107,7 @@
 
                     @foreach ($features as $index => $feature)
                         <div class="group animate-fade-in-up" style="animation-delay: {{ ($index + 1) * 100 }}ms">
-                            <div class="bg-white dark:bg-gray-800 rounded-xl p-6 h-full border border-gray-200 dark:border-gray-700 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
+                            <div class="bg-white dark:bg-gray-800 rounded-xl p-6 h-full border border-gray-200 dark:border-gray-700 shadow-xs hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
                                 <div class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-indigo-50 dark:bg-indigo-900/30 text-indigo-600 dark:text-indigo-400 mb-4 group-hover:scale-110 transition-transform duration-200">
                                     @if ($feature['icon'] === 'upload')
                                         <x-icons.upload-icon class="w-6 h-6" />
@@ -126,7 +126,7 @@
                     @endforeach
                 </div>
 
-                <div class="bg-gradient-to-r from-gray-50 to-indigo-50 dark:from-gray-800 dark:to-indigo-900/20 rounded-2xl p-6 sm:p-8 lg:p-12 mb-16 animate-fade-in-up" style="animation-delay: 500ms">
+                <div class="bg-linear-to-r from-gray-50 to-indigo-50 dark:from-gray-800 dark:to-indigo-900/20 rounded-2xl p-6 sm:p-8 lg:p-12 mb-16 animate-fade-in-up" style="animation-delay: 500ms">
                     <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 dark:text-white mb-8 text-center">How It Works</h2>
                     <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
                         @php
@@ -139,7 +139,7 @@
 
                         @foreach ($steps as $index => $step)
                             <div class="text-center group animate-fade-in-up" style="animation-delay: {{ 600 + ($index * 100) }}ms">
-                                <div class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-white dark:bg-gray-800 text-indigo-600 dark:text-indigo-400 text-xl font-bold mb-4 shadow-sm group-hover:shadow-md transition-shadow duration-200">
+                                <div class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-white dark:bg-gray-800 text-indigo-600 dark:text-indigo-400 text-xl font-bold mb-4 shadow-xs group-hover:shadow-md transition-shadow duration-200">
                                     {{ $step['num'] }}
                                 </div>
                                 <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">{{ $step['title'] }}</h3>
@@ -157,14 +157,14 @@
                     
                     @auth
                         <a href="{{ url('/dashboard') }}" 
-                           class="inline-flex items-center px-8 py-4 text-lg font-medium text-white bg-gradient-to-r from-indigo-600 to-purple-600 dark:from-indigo-500 dark:to-purple-500 rounded-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 shadow-lg">
+                           class="inline-flex items-center px-8 py-4 text-lg font-medium text-white bg-linear-to-r from-indigo-600 to-purple-600 dark:from-indigo-500 dark:to-purple-500 rounded-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 shadow-lg">
                             <x-icons.check-circle-icon class="w-5 h-5 mr-2" />
                             Go to Dashboard
                         </a>
                     @else
                         <div class="flex flex-col sm:flex-row gap-4 justify-center">
                             <a href="{{ route('register') }}" 
-                               class="inline-flex items-center justify-center px-8 py-4 text-lg font-medium text-white bg-gradient-to-r from-indigo-600 to-purple-600 dark:from-indigo-500 dark:to-purple-500 rounded-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 shadow-lg">
+                               class="inline-flex items-center justify-center px-8 py-4 text-lg font-medium text-white bg-linear-to-r from-indigo-600 to-purple-600 dark:from-indigo-500 dark:to-purple-500 rounded-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 shadow-lg">
                                 Get Started Free
                             </a>
                             <a href="{{ route('login') }}" 

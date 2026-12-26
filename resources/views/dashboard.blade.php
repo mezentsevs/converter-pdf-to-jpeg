@@ -6,7 +6,7 @@
     </x-slot>
 
     <div class="w-full max-w-3xl min-w-[280px] mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-20">
-        <div class="p-6 bg-white dark:bg-gray-800 text-gray-900 dark:text-gray-100 overflow-hidden sm:rounded-lg shadow-sm">
+        <div class="p-6 bg-white dark:bg-gray-800 text-gray-900 dark:text-gray-100 overflow-hidden sm:rounded-lg shadow-xs">
             <form
                 id="documentUploadForm"
                 method="POST"
@@ -31,7 +31,7 @@
                             <x-uikit.inputs.input-error :messages="$errors->get('document')" class="mt-2" />
                         </div>
 
-                        <x-uikit.buttons.primary-spinner-button id="documentUploadButton" class="w-full sm:w-auto h-10 sm:h-8 flex-shrink-0">
+                        <x-uikit.buttons.primary-spinner-button id="documentUploadButton" class="w-full sm:w-auto h-10 sm:h-8 shrink-0">
                             {{ __('documents.uploads.button') }}
                         </x-uikit.buttons.primary-spinner-button>
                     </div>

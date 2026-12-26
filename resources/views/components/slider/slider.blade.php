@@ -1,9 +1,9 @@
-<section id="slider" class="min-w-[320px] max-w-3xl mx-auto my-2 bg-white dark:bg-gray-800 text-center overflow-hidden sm:rounded-lg shadow-sm hidden">
+<section id="slider" class="min-w-[320px] max-w-3xl mx-auto my-2 bg-white dark:bg-gray-800 text-center overflow-hidden sm:rounded-lg shadow-xs hidden">
     <div class="p-4">
         <figure class="mb-6">
             <img
                 id="slide"
-                class="w-full rounded-lg border-2 border-gray-200 dark:border-gray-700 shadow-sm"
+                class="w-full rounded-lg border-2 border-gray-200 dark:border-gray-700 shadow-xs"
                 src=""
                 alt="{{ __('Slide') }}"
             />
