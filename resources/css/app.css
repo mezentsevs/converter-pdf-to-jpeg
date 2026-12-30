@@ -3,3 +3,10 @@
 @plugin '@tailwindcss/forms';
 
 @config '../../tailwind.config.js';
+
+@layer base {
+    button,
+    [role='button'] {
+        cursor: pointer;
+    }
+}
